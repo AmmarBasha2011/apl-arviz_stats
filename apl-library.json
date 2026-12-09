@@ -1,20 +1,20 @@
 {
-  "name": "arviz_stats",
-  "package": "arviz-stats",
-  "version": "1.0.0",
-  "title": "مكتبة arviz_stats — مكتبة arviz_stats للغة APL للغة APL",
-  "description": "مكتبة arviz_stats للغة APL. كلمات عربية للغة APL تلف حزمة arviz_stats.",
-  "entry": "arviz_stats_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "arviz-stats"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "arviz_stats"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-arviz_stats"
+ "name": "arviz_stats",
+ "package": "arviz-stats",
+ "version": "1.0.0",
+ "title": "مكتبة arviz_stats للغة APL",
+ "description": "مكتبة arviz_stats للغة APL. كلمات عربية للغة APL تلف حزمة arviz_stats.",
+ "entry": "arviz_stats_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "arviz-stats"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "arviz_stats"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-arviz_stats"
 }

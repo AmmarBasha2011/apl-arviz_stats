@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة arviz_stats للغة APL
 
 مكتبة arviz_stats للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `arviz_stats`.
